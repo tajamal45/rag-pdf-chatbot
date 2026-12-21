@@ -1,0 +1,9 @@
+# CPU-only PyTorch wheels (much smaller and lighter on RAM than the default CUDA build).
+# This is a pip index option, not an extra package; sentence-transformers pulls in torch.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit
+groq
+pypdf
+faiss-cpu
+sentence-transformers
